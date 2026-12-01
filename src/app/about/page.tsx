@@ -35,7 +35,7 @@ const values = [
 /** Shop photo beside "Our story" (4:3 landscape). Set to null to show the story without a photo. */
 const storyImage = {
   src: "/images/about.jpg",
-  alt: "The 11-seven shopfront on Kandy Road, Wattegama, lit up in the evening with the door open",
+  alt: "The 11-seven shopfront at No. 204, Kandy Road, Wattegama, lit up in the evening with an OPEN sign on the glass door",
   caption: "Our shop at No. 204, Kandy Road, Wattegama",
 } as { src: string; alt: string; caption: string } | null;
 
